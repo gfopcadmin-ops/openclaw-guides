@@ -41,6 +41,14 @@ Full write-ups with copy-paste steps live at **[openclawagent.us](https://opencl
 - [OpenClaw vs Claude Code](https://openclawagent.us/guides/openclaw-vs-claude-code.html)
 - [OpenClaw vs n8n & alternatives](https://openclawagent.us/guides/openclaw-alternatives.html)
 
+## Full guides in this repo
+
+Three complete guides are included as Markdown, so the repo is more than an index:
+
+- [Install OpenClaw on Windows](guides/install-openclaw-windows.md) — step-by-step, from Node.js to your first Telegram message
+- [Gateway security: don't get hijacked](guides/openclaw-gateway-security.md) — auth, sandboxing, and prompt-injection defense
+- [Build your first OpenClaw skill](guides/build-first-openclaw-skill.md) — a working example and the mistakes to avoid
+
 ## Quick reference
 
 > Commands change between releases. Treat this as a mental model, not copy-paste — verify against the official docs before running anything.
